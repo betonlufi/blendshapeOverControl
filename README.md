@@ -5,7 +5,7 @@ Blendshape Follow Control is a free, lightweight rigging utility for Autodesk Ma
 No need to tear down your existing rig, unbind skin weights, or redo your blendshapes. Simply pick a vertex, customize your controller shape and color, mirror if needed, and paint the influence weights.
 
 ## 🎥 Video Walkthrough
-Watch the short demo on YouTube: [Insert your YouTube link here]
+Watch the short demo on YouTube: https://youtu.be/stWJXigeD5E
 
 ## ✨ Key Features
 * **Non-Destructive Workflow:** Add new controls to meshes with active skinClusters and blendshapes.
