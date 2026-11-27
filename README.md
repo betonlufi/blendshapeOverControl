@@ -1,32 +1,114 @@
-# Blendshape Follow Control for Autodesk Maya
+# Blendshape Follow Control
 
-Blendshape Follow Control is a free, lightweight rigging utility for Autodesk Maya that allows you to easily add extra controllers and joints to a skinned mesh—even after blendshapes are already applied.
+### Additional joint-based controls for blendshape-driven characters in Autodesk Maya
 
-No need to tear down your existing rig, unbind skin weights, or redo your blendshapes. Simply pick a vertex, customize your controller shape and color, mirror if needed, and paint the influence weights.
+**Version:** 0.3  
+**Availability:** Free to download
 
-## 🎥 Video Walkthrough
-Watch the short demo on YouTube: https://youtu.be/stWJXigeD5E
+## Overview
 
-## ✨ Key Features
-* **Non-Destructive Workflow:** Add new controls to meshes with active skinClusters and blendshapes.
-* **Custom Controls:** Choose from different controller shapes and assign custom colors.
-* **Influence Pre-setting:** Adjust the initial influence weight before adding it to the mesh.
-* **Symmetry Support:** Built-in `Mirror` option for quick symmetrical setups.
-* **Fast Iteration:** Use `Reset Control Settings` to quickly add multiple controllers in a row.
+Blendshape Follow Control is a lightweight rigging utility for Autodesk Maya that allows artists to add additional controllers and joints to existing skinned meshes with blendshape-driven deformation.
 
-## 🚀 Installation & Usage
+The tool is designed to extend existing character rigs without requiring artists to unbind skin weights, rebuild blendshapes, or reconstruct the original rig.
 
-1. Download `toolName.py` from this repository.
-2. Copy the file into your Maya scripts directory:
-   ```text
-   C:\Users\YOUR_USERNAME\Documents\maya\ver nr.\scripts\bsFollow_v03.py
-   ```
-   *(Note: Replace `YOUR_USERNAME` with your Windows user name, or use your respective Maya version folder).*
-3. Open **Autodesk Maya** and launch the **Script Editor**.
-4. In a **Python** tab, paste and run the following code:
-   ```python
-  import importlib
-  import bsFollow_v03
-  importlib.reload(bsFollow_v03)
-   ```
-5. *(Optional)* Highlight the code in the Script Editor and drag it to your custom **Shelf** using the middle mouse button to create a quick-launch button.
+Additional controls follow the deformation of the selected mesh, allowing artists to introduce secondary deformation and more precise animation control.
+
+## Key Features
+
+- Non-destructive rig extension workflow
+- Support for existing skinClusters and blendshapes
+- Vertex-based controller placement
+- Automatic joint and controller hierarchy creation
+- Blendshape-driven controller positioning
+- Custom controller shapes and colors
+- Global controller scale adjustment
+- Adjustable initial skin influence weights
+- Mirror X support for symmetrical setups
+- Automatic addition of new skin influences
+- Quick iteration using Reset Control Settings
+
+## Video Demonstration
+
+[![Blendshape Follow Control Video Demonstration](https://img.youtube.com/vi/stWJXigeD5E/0.jpg)](https://youtu.be/stWJXigeD5E)
+
+[Watch the demonstration on YouTube](https://youtu.be/stWJXigeD5E)
+
+## Download
+
+[Download bsFollow_v03.py](https://github.com/betonlufi/blendshapeOverControl/raw/refs/heads/main/bsFollow_v03.py)
+
+## Compatibility
+
+- Autodesk Maya
+- Python 3
+- Windows installation workflow
+
+Compatibility with individual Maya versions and other operating systems may vary.
+
+## Installation
+
+1. Download `bsFollow_v03.py` from this repository.
+2. Copy the Python file into your Maya user scripts directory.
+
+The default location on Windows is typically:
+
+```text
+Documents/maya/<version>/scripts/
+```
+
+Replace `<version>` with your installed Maya version.
+
+3. Open Autodesk Maya.
+4. Open the Script Editor and select the Python tab.
+5. Run the following code:
+
+```python
+import importlib
+import bsFollow_v03
+importlib.reload(bsFollow_v03)
+```
+
+## Creating a Shelf Button
+
+For quick access to the tool:
+
+1. Select the launcher code in the Python Script Editor.
+2. Drag the selected code onto your custom Maya shelf using the middle mouse button.
+3. Use the newly created shelf button to launch the tool.
+
+## Getting Started
+
+1. Select a vertex on the target mesh.
+2. Assign the appropriate head joint.
+3. Configure the controller name, shape, color, and scale.
+4. Enable Mirror X if a symmetrical setup is required.
+5. Build the controller and joint setup.
+6. Configure and add the initial skin influence weights.
+7. Refine the deformation using Maya's skin weight painting tools.
+
+Use Reset Control Settings to prepare the tool for creating additional controllers.
+
+For a complete workflow demonstration, see the video above.
+
+## Use Cases
+
+- Additional facial animation controls
+- Localized deformation adjustments
+- Secondary deformation on blendshape-driven characters
+- Extending existing character rigs
+- Adding joint-based animation controls without rebuilding the original setup
+
+## Important
+
+Always save a backup of your scene before modifying an existing character rig.
+
+Test the tool in a disposable scene before integrating it into a production workflow.
+
+## Author
+
+**Zoltan Vass**  
+Character TD | Technical Artist | Maya Tools Developer
+
+- [GitHub Profile](https://github.com/betonlufi)
+- [LinkedIn](https://www.linkedin.com/in/zoli-vass-aaa9913a/)
+- [Professional Showreel](https://youtu.be/Hp-Coxo68zo)
